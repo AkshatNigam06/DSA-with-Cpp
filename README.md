@@ -187,6 +187,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0020-valid-parentheses) |
+| [0225-implement-stack-using-queues](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0225-implement-stack-using-queues) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Simulation
 |  |
@@ -257,4 +258,12 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0020-valid-parentheses) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->

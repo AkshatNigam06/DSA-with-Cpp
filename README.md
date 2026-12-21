@@ -65,6 +65,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0240-search-a-2d-matrix-ii](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0410-split-array-largest-sum) |
+| [0496-next-greater-element-i](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0611-valid-triangle-number) |
 | [0643-maximum-average-subarray-i](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0643-maximum-average-subarray-i) |
@@ -100,6 +101,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0037-sudoku-solver](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0037-sudoku-solver) |
 | [0169-majority-element](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0169-majority-element) |
 | [0424-longest-repeating-character-replacement](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0904-fruit-into-baskets) |
 | [1331-rank-transform-of-an-array](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1331-rank-transform-of-an-array) |
@@ -192,6 +194,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | ------- |
 | [0020-valid-parentheses](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0225-implement-stack-using-queues) |
+| [0496-next-greater-element-i](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0844-backspace-string-compare) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -274,4 +277,8 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0225-implement-stack-using-queues) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->

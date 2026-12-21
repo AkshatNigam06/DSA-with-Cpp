@@ -148,6 +148,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0410-split-array-largest-sum](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0611-valid-triangle-number) |
+| [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -184,6 +185,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0443-string-compression](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0844-backspace-string-compare) |
+| [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
@@ -191,6 +193,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0020-valid-parentheses](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0225-implement-stack-using-queues) |
 | [0844-backspace-string-compare](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0844-backspace-string-compare) |
+| [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Simulation
 |  |
@@ -262,6 +265,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0020-valid-parentheses) |
+| [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Design
 |  |
 | ------- |

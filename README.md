@@ -139,6 +139,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0443-string-compression](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0567-permutation-in-string) |
 | [0611-valid-triangle-number](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0611-valid-triangle-number) |
+| [0844-backspace-string-compare](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
@@ -182,17 +183,20 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0424-longest-repeating-character-replacement](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0844-backspace-string-compare) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0225-implement-stack-using-queues) |
+| [0844-backspace-string-compare](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0844-backspace-string-compare) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0054-spiral-matrix) |
+| [0844-backspace-string-compare](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0844-backspace-string-compare) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2596-check-knight-tour-configuration](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/2596-check-knight-tour-configuration) |
 ## Sliding Window

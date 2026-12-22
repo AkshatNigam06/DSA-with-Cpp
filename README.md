@@ -107,6 +107,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0904-fruit-into-baskets](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0904-fruit-into-baskets) |
 | [1331-rank-transform-of-an-array](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1331-rank-transform-of-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/2965-find-missing-and-repeated-values) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -119,10 +120,12 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0611-valid-triangle-number](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0611-valid-triangle-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [1331-rank-transform-of-an-array](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1331-rank-transform-of-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0169-majority-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -154,6 +157,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0410-split-array-largest-sum](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0611-valid-triangle-number) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -193,6 +197,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0844-backspace-string-compare](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0844-backspace-string-compare) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |

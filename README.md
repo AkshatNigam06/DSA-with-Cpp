@@ -103,6 +103,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0424-longest-repeating-character-replacement](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0567-permutation-in-string) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0904-fruit-into-baskets](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0904-fruit-into-baskets) |
 | [1331-rank-transform-of-an-array](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/1331-rank-transform-of-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/2965-find-missing-and-repeated-values) |
@@ -141,6 +142,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | [0443-string-compression](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0567-permutation-in-string) |
 | [0611-valid-triangle-number](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0611-valid-triangle-number) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0844-backspace-string-compare](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
@@ -254,10 +256,12 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 ## Depth-First Search
 |  |
 | ------- |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [2596-check-knight-tour-configuration](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [2596-check-knight-tour-configuration](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/2596-check-knight-tour-configuration) |
 ## Linked List
 |  |
@@ -281,4 +285,16 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0496-next-greater-element-i) |
+## Tree
+|  |
+| ------- |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0653-two-sum-iv-input-is-a-bst) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0653-two-sum-iv-input-is-a-bst) |
+## Binary Tree
+|  |
+| ------- |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0653-two-sum-iv-input-is-a-bst) |
 <!---LeetCode Topics End-->

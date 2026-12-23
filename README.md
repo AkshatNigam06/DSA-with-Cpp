@@ -237,6 +237,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0197-rising-temperature) |
+| [0620-not-boring-movies](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0627-swap-sex-of-employees) |
 ## Matrix
 |  |

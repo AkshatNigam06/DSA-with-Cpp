@@ -9,6 +9,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | ------- |
 | [0007-reverse-integer](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0231-power-of-two) |
@@ -102,6 +103,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 | ------- |
 | [0001-two-sum](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0013-roman-to-integer) |
 | [0037-sudoku-solver](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0037-sudoku-solver) |
 | [0169-majority-element](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0169-majority-element) |
 | [0424-longest-repeating-character-replacement](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0424-longest-repeating-character-replacement) |
@@ -193,6 +195,7 @@ Collection of LeetCode DSA solutions in C++ with detailed explanations, optimize
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/AkshatNigam06/DSA-with-Cpp/tree/master/0131-palindrome-partitioning) |
